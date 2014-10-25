@@ -4,6 +4,6 @@ Currently, MCM on a complete 500 vertex bigraph takes about 7 seconds.  I'm not 
 
 I'm using the naïve Augmenting Path algorithm, which I expected to perform in O(e * v).  Here are my results:
 
-![MCM in Complete Bigraph is O(e * v)](https://github.com/jaredbeck/graph_matching/blob/master/benchmark/plot/mcm_bipartite/complete_bigraphs/plot.png)
+![MCM in Complete Bigraph is O(e * v)](https://github.com/jaredbeck/graph_matching/blob/master/benchmark/mcm_bipartite/complete_bigraphs/plot.png)
 
 Plot generated using gnuplot.  Benchmark scripts and data may be found in `/benchmark`. 
