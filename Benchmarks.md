@@ -3,7 +3,10 @@
     * Sparse - Not yet benchmarked
     * Dense - Not yet benchmarked
     * [[Complete|benchmarking-mcm-in-complete-bigraphs]]
-  * General Graphs - Implemented, not yet benchmarked
+  * General Graphs
+    * Sparse - Not yet benchmarked
+    * Dense - Not yet benchmarked
+    * [[Complete|benchmarking-mcm-in-complete-graphs]]
 * Weighted Matching
   * Bigraphs - Not yet implemented
   * General Graphs - Not yet implemented
