@@ -6,14 +6,4 @@ I'm using the naïve Augmenting Path algorithm, which I expected to perform in O
 
 ![MCM in Complete Bigraph is O(e * v)](https://github.com/jaredbeck/graph_matching/blob/master/benchmark/plot/mcm_bipartite/complete_bigraphs/plot.png)
 
-Plot generated using gnuplot and:
-
-* Scripts
-  * [benchmark/benchmark_mcm_bipartite.rb][1]
-  * [benchmark/plot/mcm_bipartite/complete_bigraphs/mcm_complete_bigraphs.gnuplot][2]
-* Data
-  * [benchmark/plot/mcm_bipartite/complete_bigraphs/plot_data.txt][3]
-
-[1]: https://github.com/jaredbeck/graph_matching/blob/master/benchmark/benchmark_mcm_bipartite.rb
-[2]: https://github.com/jaredbeck/graph_matching/blob/master/benchmark/plot/mcm_bipartite/complete_bigraphs/mcm_complete_bigraphs.gnuplot
-[3]: https://github.com/jaredbeck/graph_matching/blob/master/benchmark/plot/mcm_bipartite/complete_bigraphs/plot_data.txt 
+Plot generated using gnuplot.  Benchmark scripts and data may be found in `/benchmark`. 
