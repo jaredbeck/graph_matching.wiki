@@ -8,5 +8,6 @@
     * Dense - Not yet benchmarked
     * [[Complete|benchmarking-mcm-in-complete-graphs]]
 * Weighted Matching
-  * Bigraphs - Not yet implemented
+  * Bigraphs
+    * [[Complete|benchmarking-mwm-in-complete-graphs]]
   * General Graphs - Not yet implemented
