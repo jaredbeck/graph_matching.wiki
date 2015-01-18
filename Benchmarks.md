@@ -9,5 +9,5 @@
     * [[Complete|benchmarking-mcm-in-complete-graphs]]
 * Weighted Matching
   * Bigraphs
-    * [[Complete|benchmarking-mwm-in-complete-graphs]]
+    * [[Complete|benchmarking-mwm-in-complete-bigraphs]]
   * General Graphs - Not yet implemented
