@@ -1,6 +1,6 @@
 All benchmarks performed on a 3.06 GHz Intel Core i3 with 12 GB 1333 MHz DDR3, using ruby 2.2.0, unless stated otherwise.
 
-Benchmarks on *complete* graphs give a reasonable upper bound, while *sparse* graphs are more representative of real-world problems.
+Benchmarks on **complete** graphs give a reasonable upper bound, while **sparse** graphs are more representative of real-world problems.
 
 * Maximum Cardinality Matching
   * Bigraphs
